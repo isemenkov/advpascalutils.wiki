@@ -8,6 +8,7 @@ AdvPascalUtils is a library of some useful patterns and complex data structures 
   * [Installation](#installation)
   * [Usage](#usage)
   * [Data structures](#data-structures)
+    * [TActionManager](https://github.com/isemenkov/advpascalutils/wiki/TActionManager)
     * [TEventManager](https://github.com/isemenkov/advpascalutils/wiki/TEventManager)
 
 ### Requirements
